@@ -17,6 +17,10 @@ It takes about half an hour to fly from one side to the other. There are snowy m
 
 All 64 strips are there from the start. Find them yourself, or take jobs that add them to your chart.
 
+## A trail to every base
+
+Every strip can be reached on foot. 900 kilometers of trails climb the mountains in switchbacks and cross rivers on plank bridges, with signposts at every camp and fork.
+
 ## Four planes
 
 | | |
@@ -27,6 +31,16 @@ All 64 strips are there from the start. Find them yourself, or take jobs that ad
 | **Kestrel T7** | A fast turboprop. Repairs cost a fortune |
 
 They pull left under power, drift in a crosswind, stall, spin, pick up ice and bend if you pull too hard. The wind climbs one side of a mountain and tumbles down the other.
+
+They need care, too. Warm the oil before you take off, don't cook the engine in a long climb, and watch for ice in the carburetor. Freight goes in the front or the back, and a tail-heavy plane is a handful.
+
+## On the radio
+
+Every base has a weather computer and a radio you can talk on. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
+
+## Fly with friends
+
+Up to four pilots run one company. You share the money, the debt, the jobs and the planes, and a friend can ride along.
 
 ## Look after your things
 
