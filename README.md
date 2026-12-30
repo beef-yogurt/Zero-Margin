@@ -20,9 +20,17 @@ Zero Margin is still being made. There is nothing to download yet.
 
 Pick any spot. Chop wood, break stone and strip old wrecks, then build: twelve things, from a tent and a fire to a cabin, a workshop, a hangar and your own runway. The better your place, the better the planes you can make there, and the farther you get.
 
-## Four legends
+## Tall tales
 
-A neck as thick as a stovepipe, out on the lake at first light. A white bear as big as a truck. Listen to what people tell you, find the spot at the right hour, and take the picture. After that it moves on, and gets harder to find.
+Sit down with somebody and they may tell you what they once saw. A neck coming up out of a flat lake. A light going round over the desert at night. Nobody asks you to do anything about it, and nothing is marked on your chart. But some of them would give a great deal to see a photograph.
+
+## Trees fall where they fall
+
+Chop a tree and it comes down with its whole weight, so mind where you stand and where you parked. Break it up into logs, and watch them on a slope: they roll. An axe and a pickaxe hang in your first cabin, and better ones can be ordered to any base you have found.
+
+## No guns
+
+Bears are rare, and they are bears. Tie bells to your boots and most of them hear you coming and wander off. For the others there is bear spray, and it matters which way the wind blows.
 
 ## An 88 kilometer map
 
@@ -36,7 +44,7 @@ Every strip can be reached on foot. 900 kilometers of trails climb the mountains
 
 ## Things along the way
 
-There are 240 places to find beside the trails: lookouts, old camps, canoes, lost packs and more, each with a reason to stop. Deer, foxes, goats, rams and hares live here too. Deep in the woods there are a few grizzly bears. Keep your distance.
+There are 240 places to find beside the trails: lookouts, old camps, canoes, lost packs and more, each with a reason to stop. Deer, foxes, goats, rams and hares live here too. Deep in the woods there are a few grizzly bears.
 
 People live at the bases. They know what is hidden nearby, and what the weather is up to.
 
