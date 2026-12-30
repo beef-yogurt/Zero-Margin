@@ -26,7 +26,7 @@ Every strip can be reached on foot. 900 kilometers of trails climb the mountains
 
 ## Things along the way
 
-There are 240 places to find beside the trails: lookouts, old camps, canoes, lost packs and more, each with a reason to stop. Deer, foxes, goats, rams, hares and grizzly bears live here too. Keep your distance from the last one.
+There are 240 places to find beside the trails: lookouts, old camps, canoes, lost packs and more, each with a reason to stop. Deer, foxes, goats, rams and hares live here too. Deep in the woods there are a few grizzly bears. Keep your distance.
 
 People live at the bases. They know what is hidden nearby, and what the weather is up to.
 
