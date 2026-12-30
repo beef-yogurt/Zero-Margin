@@ -62,7 +62,9 @@ Your first Wren is bare bones: an airspeed gauge, a compass, and holes where eve
 
 ## Build it up
 
-Order any of 18 parts, each in three marks, and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
+Order any of 20 parts, each in three marks, and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
+
+Or roll into a hangar. There are four kinds of workshops: one for paint, one for engines, one for wheels and wings, one for lights. They fit parts on the spot, for more money, and each has a few things the others don't.
 
 Every package comes with a magnet for the fridge: 24 different planes to collect.
 
@@ -93,7 +95,6 @@ Up to four pilots run one company. You share the money, the jobs, the planes and
 ## Look after your things
 
 - **Six parts can break:** engine, propeller, both wings, landing gear and tail. Walk around the plane and fix each one, for a price.
-- **Tie the plane down,** or a storm will push it around.
 - **Stay warm.** Over cold mountains you need a cabin heater. On the ground, chop wood, build a fire and pitch a tent. There is no food or water to worry about.
 - **Wrecked it?** The plane stays where it came down, with your freight. Go back with spare parts and make it fly again.
 

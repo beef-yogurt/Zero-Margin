@@ -10,7 +10,8 @@
 | How the Steam Controller talks | Learned from [SDL](https://github.com/libsdl-org/SDL) | zlib |
 | Voices | Made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) | Apache 2.0 |
 | Connecting friends | [PeerJS](https://peerjs.com) | MIT |
-| Cabin, tent, campfire, pallet | [Mint](https://mint.gg), AI-generated | CC0 |
+| Mountain shapes | AW3D30 elevation data, © JAXA, by way of [MapLibre](https://github.com/maplibre/demotiles), reshaped for the game | Free to use with credit |
+| Tent, campfire, pallet | [Mint](https://mint.gg), AI-generated | CC0 |
 | Ground textures: rock and tundra | [Poly Haven](https://polyhaven.com) | CC0 |
 | Ground textures: grass, gravel, dirt | [Babylon.js Assets](https://github.com/BabylonJS/Assets), edited | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Water ripples | [three.js](https://github.com/mrdoob/three.js) examples | MIT |
