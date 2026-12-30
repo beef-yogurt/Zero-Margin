@@ -16,5 +16,6 @@
 | Ground textures: grass, gravel, dirt | [Babylon.js Assets](https://github.com/BabylonJS/Assets), edited | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Water ripples | [three.js](https://github.com/mrdoob/three.js) examples | MIT |
 | 3D drawing | [three.js](https://threejs.org) | MIT |
+| Opening packed 3D files | [Draco](https://github.com/google/draco), [Basis Universal](https://github.com/BinomialLLC/basis_universal) | Apache 2.0 |
 | Icons | [Lucide](https://lucide.dev) | ISC |
 | Lettering | [B612](https://b612-font.com), Ubuntu | SIL Open Font License |
