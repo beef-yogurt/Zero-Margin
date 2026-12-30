@@ -4,8 +4,7 @@
 |---|---|---|
 | Sound effects | [Soundza](https://soundza.com) | Soundza Standard License |
 | Trees, rocks, cactus, barrels, crates, toolbox, axe | [Poly Haven](https://polyhaven.com), reduced for the web by [Real 3D Models](https://github.com/ChrisWu132/real-3d-models), which also made the pine tree | CC0 |
-| Radio, desk, chair | [Poly Haven](https://polyhaven.com), reduced by Real 3D Models | CC0 |
-| Computer, person | [Mint](https://mint.gg), AI-generated | CC0 |
+| Person | [Mint](https://mint.gg), AI-generated | CC0 |
 | Radio voices | Made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) | Apache 2.0 |
 | Connecting friends | [PeerJS](https://peerjs.com) | MIT |
 | Cabin, tent, campfire, pallet | [Mint](https://mint.gg), AI-generated | CC0 |

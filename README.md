@@ -9,7 +9,8 @@ Zero Margin is still being made. There is nothing to download yet.
 | | |
 |---|---|
 | ![Coming in over the mountains](pictures/mountains.jpg) | ![At the controls of the Packer 180](pictures/cockpit.jpg) |
-| ![Checking the plane by hand](pictures/walkaround.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
+| ![The Packer 180, tail down in the grass](pictures/walkaround.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
+| ![A hangar with its door folded up](pictures/hangar.jpg) | ![The radio cabin: ham radios and a computer](pictures/cabin.jpg) |
 
 ## An 88 kilometer map
 
@@ -35,6 +36,14 @@ Your first Wren is bare bones: an airspeed gauge, a compass, and holes where eve
 ## Build it up
 
 Order any of 16 parts and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
+
+Every package comes with a magnet for the fridge: 24 different planes to collect.
+
+## Take pictures
+
+Buy a digital camera, take pictures anywhere, and print them at any computer. Pin them up in your plane, or on the cork boards in cabins all over the map.
+
+## No display on the screen
 
 There is no display floating on the screen. What you need to know is on the instrument panel, or on the watch on your wrist.
 
