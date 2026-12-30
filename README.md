@@ -1,6 +1,6 @@
 ![Zero Margin](pictures/preview.jpg)
 
-First-person bush flying. Haul freight between 64 mountain landing strips, fix your own plane, and don't put it down hard. If you wreck it, it's gone.
+First-person bush flying and building. Haul freight between 64 mountain landing strips, build a place of your own wherever you can land, and go looking for the legends people whisper about. There is no story to finish and no ending.
 
 ### Coming soon
 
@@ -13,6 +13,16 @@ Zero Margin is still being made. There is nothing to download yet.
 | ![The twin-engine Ursa 1200](pictures/twin.jpg) | ![A storm on the horizon](pictures/storm.jpg) |
 | ![An old camp beside a trail](pictures/camp.jpg) | ![A hangar with its door folded up](pictures/hangar.jpg) |
 | ![The radio cabin: ham radios, a computer and a bed](pictures/cabin.jpg) | ![A grizzly bear that has had enough](pictures/bear.jpg) |
+
+## A place of your own
+
+![A home by the runway at dusk](pictures/home.jpg)
+
+Pick any spot. Chop wood, break stone and strip old wrecks, then build: twelve things, from a tent and a fire to a cabin, a workshop, a hangar and your own runway. The better your place, the better the planes you can make there, and the farther you get.
+
+## Four legends
+
+A neck as thick as a stovepipe, out on the lake at first light. A white bear as big as a truck. Listen to what people tell you, find the spot at the right hour, and take the picture. After that it moves on, and gets harder to find.
 
 ## An 88 kilometer map
 
@@ -66,18 +76,18 @@ They need care, too. Warm the oil before you take off, don't cook the engine in 
 
 ## On the radio
 
-Every base has a ham radio that reads the forecast for the day, and a computer with a weather radar, mail with new jobs, your bank and a parts store. The weather really moves across the map, so the radar shows what you will fly into. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
+Every base has a ham radio that reads the forecast for the day, and a computer with a weather radar, mail with new jobs, a bank and a parts store. The weather really moves across the map, so the radar shows what you will fly into. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
 
 ## Fly with friends
 
-Up to four pilots run one company. You share the money, the debt, the jobs and the planes, and a friend can ride along.
+Up to four pilots run one company. You share the money, the jobs, the planes and everything you build, and a friend can ride along.
 
 ## Look after your things
 
 - **Six parts can break:** engine, propeller, both wings, landing gear and tail. Walk around the plane and fix each one, for a price.
 - **Tie the plane down,** or a storm will push it around.
 - **Stay warm.** Over cold mountains you need a cabin heater. On the ground, chop wood, build a fire and pitch a tent. There is no food or water to worry about.
-- **Out of money?** Bills go on a credit card. The bank takes a share of every job, and if you owe too much, it takes a plane.
+- **Wrecked it?** The plane stays where it came down, with your freight. Go back with spare parts and make it fly again.
 
 Landscape only on phones.
 
