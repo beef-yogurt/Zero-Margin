@@ -8,9 +8,11 @@ Zero Margin is still being made. There is nothing to download yet.
 
 | | |
 |---|---|
-| ![Coming in over the mountains](pictures/mountains.jpg) | ![At the controls of the Packer 180](pictures/cockpit.jpg) |
-| ![The Packer 180, tail down in the grass](pictures/walkaround.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
-| ![A hangar with its door folded up](pictures/hangar.jpg) | ![The radio cabin: ham radios and a computer](pictures/cabin.jpg) |
+| ![Coming in over the mountains](pictures/mountains.jpg) | ![At the controls of the Wren 90](pictures/cockpit.jpg) |
+| ![Checking the plane over before a flight](pictures/walkaround.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
+| ![The twin-engine Ursa 1200](pictures/twin.jpg) | ![A storm on the horizon](pictures/storm.jpg) |
+| ![An old camp beside a trail](pictures/camp.jpg) | ![A hangar with its door folded up](pictures/hangar.jpg) |
+| ![The radio cabin: ham radios, a computer and a bed](pictures/cabin.jpg) | ![A grizzly bear that has had enough](pictures/bear.jpg) |
 
 ## An 88 kilometer map
 
@@ -22,7 +24,13 @@ All 64 strips are there from the start. Find them yourself, or take a job by mai
 
 Every strip can be reached on foot. 900 kilometers of trails climb the mountains in switchbacks and cross rivers on plank bridges, with signposts at every camp and fork.
 
-## Four planes
+## Things along the way
+
+There are 240 places to find beside the trails: lookouts, old camps, canoes, lost packs and more, each with a reason to stop. Deer, foxes, goats, rams, hares and grizzly bears live here too. Keep your distance from the last one.
+
+People live at the bases. They know what is hidden nearby, and what the weather is up to.
+
+## Five planes
 
 | | |
 |---|---|
@@ -30,18 +38,21 @@ Every strip can be reached on foot. 900 kilometers of trails climb the mountains
 | **Packer 180** | The all-rounder |
 | **Muskeg 450** | Old, loud and thirsty. Hauls heavy loads out of short strips |
 | **Kestrel T7** | A fast turboprop. Repairs cost a fortune |
+| **Ursa 1200** | Two engines and a whole shed of freight |
 
 Your first Wren is bare bones: an airspeed gauge, a compass, and holes where everything else used to be.
 
 ## Build it up
 
-Order any of 16 parts and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
+Order any of 18 parts, each in three marks, and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
 
 Every package comes with a magnet for the fridge: 24 different planes to collect.
 
+Before a flight, walk around the plane and lay your hand on every part. Check off the whole list and she flies better for a while.
+
 ## Take pictures
 
-Buy a digital camera, take pictures anywhere, and print them at any computer. Pin them up in your plane, or on the cork boards in cabins all over the map.
+Buy a digital camera, take pictures anywhere, and print them at any computer. An almanac pays for pictures of animals. Pin the rest up in your plane, or on the cork boards in cabins all over the map.
 
 ## No display on the screen
 
@@ -65,7 +76,7 @@ Up to four pilots run one company. You share the money, the debt, the jobs and t
 
 - **Six parts can break:** engine, propeller, both wings, landing gear and tail. Walk around the plane and fix each one, for a price.
 - **Tie the plane down,** or a storm will push it around.
-- **Stay warm.** Chop wood, build a fire and pitch a tent. There is no food or water to worry about.
+- **Stay warm.** Over cold mountains you need a cabin heater. On the ground, chop wood, build a fire and pitch a tent. There is no food or water to worry about.
 - **Out of money?** Bills go on a credit card. The bank takes a share of every job, and if you owe too much, it takes a plane.
 
 Landscape only on phones.

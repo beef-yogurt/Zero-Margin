@@ -4,8 +4,9 @@
 |---|---|---|
 | Sound effects | [Soundza](https://soundza.com) | Soundza Standard License |
 | Trees, rocks, cactus, barrels, crates, toolbox, axe | [Poly Haven](https://polyhaven.com), reduced for the web by [Real 3D Models](https://github.com/ChrisWu132/real-3d-models), which also made the pine tree | CC0 |
-| Person | [Mint](https://mint.gg), AI-generated | CC0 |
-| Radio voices | Made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) | Apache 2.0 |
+| People, animals, tent, canoe, tractor, snowmobile, telescope, backpack, stone cross, fire pit, log | [Mint](https://mint.gg), AI-generated, by way of [Real 3D Models](https://github.com/ChrisWu132/real-3d-models) | CC0 |
+| How the Steam Controller talks | Learned from [SDL](https://github.com/libsdl-org/SDL) | zlib |
+| Voices | Made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) | Apache 2.0 |
 | Connecting friends | [PeerJS](https://peerjs.com) | MIT |
 | Cabin, tent, campfire, pallet | [Mint](https://mint.gg), AI-generated | CC0 |
 | Ground textures: rock and tundra | [Poly Haven](https://polyhaven.com) | CC0 |
