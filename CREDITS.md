@@ -14,4 +14,4 @@
 | Water ripples | [three.js](https://github.com/mrdoob/three.js) examples | MIT |
 | 3D drawing | [three.js](https://threejs.org) | MIT |
 | Icons | [Lucide](https://lucide.dev) | ISC |
-| Lettering | [B612](https://b612-font.com) | SIL Open Font License |
+| Lettering | [B612](https://b612-font.com), Ubuntu | SIL Open Font License |

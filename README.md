@@ -15,7 +15,7 @@ Zero Margin is still being made. There is nothing to download yet.
 
 It takes about half an hour to fly from one side to the other. There are snowy mountains, a volcano, red desert, rivers, a coast and islands. The chart starts blank and only fills in with what you can really see: fly higher to see farther, and mountains block the view.
 
-All 64 strips are there from the start. Find them yourself, or take jobs that add them to your chart.
+All 64 strips are there from the start. Find them yourself, or take a job by mail: it marks the base on your chart, but not the way there.
 
 ## A trail to every base
 
@@ -30,13 +30,23 @@ Every strip can be reached on foot. 900 kilometers of trails climb the mountains
 | **Muskeg 450** | Old, loud and thirsty. Hauls heavy loads out of short strips |
 | **Kestrel T7** | A fast turboprop. Repairs cost a fortune |
 
+Your first Wren is bare bones: an airspeed gauge, a compass, and holes where everything else used to be.
+
+## Build it up
+
+Order any of 16 parts and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
+
+There is no display floating on the screen. What you need to know is on the instrument panel, or on the watch on your wrist.
+
+## In the air
+
 They pull left under power, drift in a crosswind, stall, spin, pick up ice and bend if you pull too hard. The wind climbs one side of a mountain and tumbles down the other.
 
 They need care, too. Warm the oil before you take off, don't cook the engine in a long climb, and watch for ice in the carburetor. Freight goes in the front or the back, and a tail-heavy plane is a handful.
 
 ## On the radio
 
-Every base has a weather computer and a radio you can talk on. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
+Every base has a ham radio that reads the forecast for the day, and a computer with a weather radar, mail with new jobs, your bank and a parts store. The weather really moves across the map, so the radar shows what you will fly into. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
 
 ## Fly with friends
 
