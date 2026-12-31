@@ -11,6 +11,7 @@ Zero Margin is still being made. There is nothing to download yet.
 | ![Coming in over the mountains](pictures/mountains.jpg) | ![At the controls of the Wren 90](pictures/cockpit.jpg) |
 | ![Checking the plane over before a flight](pictures/walkaround.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
 | ![The twin-engine Ursa 1200](pictures/twin.jpg) | ![A storm on the horizon](pictures/storm.jpg) |
+| ![Around the pylon in the red desert](pictures/race.jpg) | ![Freight going down by parachute](pictures/airdrop.jpg) |
 | ![An old camp beside a trail](pictures/camp.jpg) | ![A hangar with its door folded up](pictures/hangar.jpg) |
 | ![The radio cabin: ham radios, a computer and a bed](pictures/cabin.jpg) | ![A grizzly bear that has had enough](pictures/bear.jpg) |
 
@@ -18,7 +19,17 @@ Zero Margin is still being made. There is nothing to download yet.
 
 ![A home by the runway at dusk](pictures/home.jpg)
 
-Pick any spot. Chop wood, break stone and strip old wrecks, then build: twelve things, from a tent and a fire to a cabin, a workshop, a hangar and your own runway. The better your place, the better the planes you can make there, and the farther you get.
+Pick any spot. Chop wood, break stone and strip old wrecks, then build: sixteen things, from a tent and a fire to a cabin, a workshop, a hangar and your own runway. A greenhouse, a sawmill, a fishing dock and a freight depot keep working while you are away. The better your place, the better the planes you can make there, and the farther you get.
+
+![A floatplane at a home-built dock](pictures/dock.jpg)
+
+## Jobs where nobody can land
+
+Some camps have no runway at all. Fly low over the white cross and push the crates out under parachutes. When somebody is hurt out there, find a place to put her down, carry them in and get them to a doctor.
+
+## Contests
+
+Every base has a line on its runway: touch down after it and stop as short as you can. Eight bases have a pylon race. Bronze, silver and gold, and your records stay on the board.
 
 ## Tall tales
 
@@ -86,7 +97,9 @@ They need care, too. Warm the oil before you take off, don't cook the engine in 
 
 ## On the radio
 
-Every base has a ham radio that reads the forecast for the day, and a computer with a weather radar, mail with new jobs, a bank and a parts store. The weather really moves across the map, so the radar shows what you will fly into. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
+![The computer in a radio cabin](pictures/computer.jpg)
+
+Every base has a ham radio that reads the forecast for the day, and a computer with a weather radar, mail with new jobs, a bank, a parts store and the everyday things: notes, a calculator, a calendar. What you write down is on every computer you sit down at. The weather really moves across the map, so the radar shows what you will fly into. In the air, your radio only listens: weather reports, storm warnings, and Dell from dispatch, who knows you can't answer.
 
 ## Fly with friends
 
