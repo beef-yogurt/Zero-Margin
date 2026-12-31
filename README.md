@@ -1,10 +1,10 @@
 ![Zero Margin](pictures/preview.jpg)
 
-First-person bush flying and building. Haul freight between 64 mountain landing strips, build a place of your own wherever you can land, and go looking for the legends people whisper about. There is no story to finish and no ending.
+First-person bush flying. Haul freight between 64 mountain landing strips, look after your plane, and go looking for the legends people whisper about. There is no story to finish and no ending.
 
-### Coming soon
+### Early access
 
-Zero Margin is still being made. There is nothing to download yet.
+**[Play it in your browser](https://beef-yogurt.github.io/Beef-Yogurt-s-LAUNCHER/play/zero-margin/)**, or get it with [Beef Yogurt's launcher](https://beef-yogurt.github.io/Beef-Yogurt-s-LAUNCHER/). It's still being made, so new things keep coming and some will change.
 
 | | |
 |---|---|
@@ -14,14 +14,6 @@ Zero Margin is still being made. There is nothing to download yet.
 | ![Around the pylon in the red desert](pictures/race.jpg) | ![Freight going down by parachute](pictures/airdrop.jpg) |
 | ![An old camp beside a trail](pictures/camp.jpg) | ![A hangar with its door folded up](pictures/hangar.jpg) |
 | ![The radio cabin: ham radios, a computer and a bed](pictures/cabin.jpg) | ![A grizzly bear that has had enough](pictures/bear.jpg) |
-
-## A place of your own
-
-![A home by the runway at dusk](pictures/home.jpg)
-
-Pick any spot. Chop wood, break stone and strip old wrecks, then build: sixteen things, from a tent and a fire to a cabin, a workshop, a hangar and your own runway. A greenhouse, a sawmill, a fishing dock and a freight depot keep working while you are away. The better your place, the better the planes you can make there, and the farther you get.
-
-![A floatplane at a home-built dock](pictures/dock.jpg)
 
 ## Jobs where nobody can land
 
@@ -34,10 +26,6 @@ Every base has a line on its runway: touch down after it and stop as short as yo
 ## Tall tales
 
 Sit down with somebody and they may tell you what they once saw. A neck coming up out of a flat lake. A light going round over the desert at night. Nobody asks you to do anything about it, and nothing is marked on your chart. But some of them would give a great deal to see a photograph.
-
-## Trees fall where they fall
-
-Chop a tree and it comes down with its whole weight, so mind where you stand and where you parked. Break it up into logs, and watch them on a slope: they roll. An axe and a pickaxe hang in your first cabin, and better ones can be ordered to any base you have found.
 
 ## No guns
 
@@ -103,13 +91,13 @@ Every base has a ham radio that reads the forecast for the day, and a computer w
 
 ## Fly with friends
 
-Up to four pilots run one company. You share the money, the jobs, the planes and everything you build, and a friend can ride along.
+Up to four pilots run one company. You share the money, the jobs and the planes, and a friend can ride along.
 
 ## Look after your things
 
 - **Six parts can break:** engine, propeller, both wings, landing gear and tail. Walk around the plane and fix each one, for a price.
-- **Stay warm.** Over cold mountains you need a cabin heater. On the ground, chop wood, build a fire and pitch a tent. There is no food or water to worry about.
-- **Wrecked it?** The plane stays where it came down, with your freight. Go back with spare parts and make it fly again.
+- **Stay warm.** Over cold mountains you need a cabin heater. On the ground, make a fire. There is no food or water to worry about.
+- **Wrecked it?** The plane stays where it came down, with your freight. Go back with spare parts and make it fly again, or pay a recovery company to bring it home.
 
 Landscape only on phones.
 
