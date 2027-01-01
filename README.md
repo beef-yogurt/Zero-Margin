@@ -8,12 +8,21 @@ First-person bush flying. Haul freight between 64 mountain landing strips, look 
 
 | | |
 |---|---|
-| ![Coming in over the mountains](pictures/mountains.jpg) | ![At the controls of the Wren 90](pictures/cockpit.jpg) |
-| ![Checking the plane over before a flight](pictures/walkaround.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
+| ![Homestead, the town where you start](pictures/town.jpg) | ![Through the red canyon](pictures/canyon.jpg) |
+| ![Landing in winter](pictures/winter.jpg) | ![At the controls, down in the canyon](pictures/canyon-cockpit.jpg) |
+| ![Checking the plane over before a flight](pictures/clipboard.jpg) | ![A fire beside an old wreck](pictures/night.jpg) |
 | ![The twin-engine Ursa 1200](pictures/twin.jpg) | ![A storm on the horizon](pictures/storm.jpg) |
 | ![Around the pylon in the red desert](pictures/race.jpg) | ![Freight going down by parachute](pictures/airdrop.jpg) |
 | ![An old camp beside a trail](pictures/camp.jpg) | ![A hangar with its door folded up](pictures/hangar.jpg) |
 | ![The radio cabin: ham radios, a computer and a bed](pictures/cabin.jpg) | ![A grizzly bear that has had enough](pictures/bear.jpg) |
+
+## Homestead
+
+Your first base is a town: one dirt street with shops, houses and a church. You can walk into all fifteen buildings and talk to the people.
+
+## The canyon
+
+Far in the southeast the ground drops away into a huge red canyon. Fly through it, or land and climb: each mouse button is one hand, and a hand that hangs alone gets tired. With a rope and anchors you can go down a cliff, too.
 
 ## Jobs where nobody can land
 
@@ -57,13 +66,13 @@ People live at the bases. They know what is hidden nearby, and what the weather 
 | **Kestrel T7** | A fast turboprop. Repairs cost a fortune |
 | **Ursa 1200** | Two engines and a whole shed of freight |
 
-Your first Wren is bare bones: an airspeed gauge, a compass, and holes where everything else used to be.
+Your first Wren has its gauges and not much else.
 
 ## Build it up
 
-Order any of 20 parts, each in three marks, and have them delivered to the base you choose. Fit them yourself with real steps, wiring, lining up and tightening bolts, or pay the mechanic and leave the plane in the hangar overnight. Gauges are easy. An engine swap is not, but it changes the plane.
+Roll your plane into any hangar for repairs, paint and new parts. Look at a part and you see it on your plane before you pay. There are four kinds of hangar, and each one has a few things the others don't.
 
-Or roll into a hangar. There are four kinds of workshops: one for paint, one for engines, one for wheels and wings, one for lights. They fit parts on the spot, for more money, and each has a few things the others don't.
+Out in the field you fix her yourself with spare parts, and good timing makes it quick.
 
 Every package comes with a magnet for the fridge: 24 different planes to collect.
 
@@ -79,7 +88,7 @@ There is no display floating on the screen. What you need to know is on the inst
 
 ## In the air
 
-They pull left under power, drift in a crosswind, stall, spin, pick up ice and bend if you pull too hard. The wind climbs one side of a mountain and tumbles down the other.
+They pull left under power, drift in a crosswind, stall, pick up ice and bend if you pull too hard. The wind climbs one side of a mountain and tumbles down the other.
 
 They need care, too. Warm the oil before you take off, don't cook the engine in a long climb, and watch for ice in the carburetor. Freight goes in the front or the back, and a tail-heavy plane is a handful.
 
@@ -95,9 +104,9 @@ Up to four pilots run one company. You share the money, the jobs and the planes,
 
 ## Look after your things
 
-- **Six parts can break:** engine, propeller, both wings, landing gear and tail. Walk around the plane and fix each one, for a price.
+- **Six parts can break:** engine, propeller, both wings, landing gear and tail. Fix each one while it's only worn.
 - **Stay warm.** Over cold mountains you need a cabin heater. On the ground, make a fire. There is no food or water to worry about.
-- **Wrecked it?** The plane stays where it came down, with your freight. Go back with spare parts and make it fly again, or pay a recovery company to bring it home.
+- **A real crash and she is gone,** with her parts, her freight and the pictures you hadn't brought home. Your money and your other planes stay. If she's only stuck or bent, fix her yourself or pay a recovery company to bring her back.
 
 Landscape only on phones.
 
@@ -105,4 +114,4 @@ Landscape only on phones.
 
 This page shows the game. Its source is not published here.
 
-Copyright 2026 beef-yogurt. All rights reserved. Free assets are credited in [CREDITS.md](CREDITS.md).
+Copyright 2026-2027 beef-yogurt. All rights reserved. Free assets are credited in [CREDITS.md](CREDITS.md).

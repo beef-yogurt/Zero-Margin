@@ -3,7 +3,8 @@
 | What | From | License |
 |---|---|---|
 | Sound effects | [Soundza](https://soundza.com) | Soundza Standard License |
-| Trees, rocks, cactus, barrels, crates, toolbox, furniture, lantern, shelves, compressor, hand truck | [Poly Haven](https://polyhaven.com), reduced for the web by [Real 3D Models](https://github.com/ChrisWu132/real-3d-models), which also made the pine tree | CC0 |
+| Trees, rocks, boulders, cactus, clipboard, barrels, crates, toolbox, furniture, lantern, shelves, compressor, hand truck | [Poly Haven](https://polyhaven.com), reduced for the web by [Real 3D Models](https://github.com/ChrisWu132/real-3d-models), which also made the pine tree | CC0 |
+| Heads and faces | Shapes from [MakeHuman](https://github.com/makehumancommunity/makehuman), skin and hair of our own | CC0 |
 | People, animals, tent, canoe, tractor, snowmobile, telescope, backpack, stone cross, fire pit, log, guitar, generator, tool cart, pickup truck, shovel, pumpkin | [Mint](https://mint.gg), AI-generated, by way of [Real 3D Models](https://github.com/ChrisWu132/real-3d-models) | CC0 |
 | Hands | [WebXR Input Profiles](https://github.com/immersive-web/webxr-input-profiles), Copyright (c) 2019 Amazon | MIT |
 | How people walk and run | [CMU Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu), in the BVH version by Bruce Hahne. The database was created with funding from NSF EIA-0196217 | Free for all uses |
